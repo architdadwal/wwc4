@@ -1,6 +1,6 @@
 import { lazy, Suspense, useEffect } from 'react'
 import { Routes, Route, useLocation } from 'react-router-dom'
-import { TopBar, Nav, Footer } from './components/Layout'
+import { TopBar, Nav, GoogleReviews, SocialLinks, Footer } from './components/Layout'
 
 const Home = lazy(() => import('./pages/Home.jsx'))
 const Trips = lazy(() => import('./pages/Trips.jsx'))
@@ -42,6 +42,8 @@ export default function App() {
           </Routes>
         </Suspense>
       </main>
+      <GoogleReviews />
+      <SocialLinks />
       <Footer />
     </>
   )
